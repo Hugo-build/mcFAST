@@ -16,3 +16,5 @@ results/openfast/*
 !results/openfast/README.md
 workspaces/
 .DS_Store
+.claude/
+.cursor/
